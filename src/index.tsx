@@ -1,4 +1,10 @@
 import { createRoot } from 'react-dom/client';
-import { App } from './App';
 
-createRoot(document.getElementById('root') as HTMLElement).render(<App />);
+import 'bulma/css/bulma.css';
+import '@fortawesome/fontawesome-free/css/all.css';
+
+import { Root } from './Root';
+
+const container = document.getElementById('root') as HTMLElement;
+
+createRoot(container).render(<Root />);
